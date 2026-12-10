@@ -1,77 +1,71 @@
-<div align="center">
-<a href="#"><img width="20%" height="auto"  src="https://blush.design/api/download?shareUri=WsjLf9BmSiEKo8m6&w=800&h=800&fm=png" height="175px"/></a>
-</div>
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Mainak</h1>
-<h3 align="center">I'm a B.tech undergrad & full-stack enthusiast from India.</h3>
+&#x20;\<div align="center">
 
+# Hi 👋, I'm Mainak Roy
+
+### DevOps & Cloud Infrastructure Engineer | AWS | Azure | VMware | Linux | Windows Server
+
+Infrastructure and Cloud Support Engineer from India, passionate about cloud technologies, automation, virtualization, and building reliable IT infrastructure.
+
+\</div>
 
 ## 🙋‍♂️ About Me
 
+- 💼 Currently working as an **Infrastructure & Cloud Support Engineer at Tech Mahindra**.
+- ☁️ Hands-on experience with **AWS, Microsoft Azure, and Cloud Infrastructure Administration**.
+- 🖥️ Experienced in **Windows Server Administration, Linux Administration, VMware vSphere, and Virtualization**.
+- ⚙️ Interested in **DevOps, Infrastructure Automation, Cloud Operations, and CI/CD**.
+- 🔧 Working with **PowerShell, Bash, Terraform, ServiceNow, and Infrastructure Monitoring**.
+- 🌱 Continuously learning and exploring **DevOps tools, Cloud Automation, and Infrastructure as Code (IaC)**.
+- 👯 Open to collaborating on **Cloud, DevOps, and Open-Source Infrastructure Projects**.
+- 📫 Reach me at: [**mainakroy050@gmail.com**](mailto\:mainakroy050@gmail.com)
 
-- 📚 Persuing B.Tech in ECE **Currently I'm in my Final year**
+## 🚀 Technologies & Tools
 
-- 🌱 I’m currently learning **Data Structures and Algorithms.**
+### ☁️ Cloud Platforms
 
-- 👯 I’m looking to collaborate on **OpenSource Projects**
+\<p align="left"> \<a href="[https://aws.amazon.com/](https://aws.amazon.com/)">\<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" width="48"/>\</a> \<a href="[https://azure.microsoft.com/](https://azure.microsoft.com/)">\<img src="[https://skillicons.dev/icons?i=azure](https://skillicons.dev/icons?i=azure)" width="48"/>\</a> \</p>
 
-- 📫 How to reach me **mainakroy050@gmail.com**
+### ⚙️ DevOps & Automation
 
-- ⚡ Fun fact **I love to Draw & play games .**
+\<p align="left"> \<a href="[https://www.terraform.io/](https://www.terraform.io/)">\<img src="[https://skillicons.dev/icons?i=terraform](https://skillicons.dev/icons?i=terraform)" width="48"/>\</a> \<a href="[https://www.docker.com/](https://www.docker.com/)">\<img src="[https://skillicons.dev/icons?i=docker](https://skillicons.dev/icons?i=docker)" width="48"/>\</a> \<a href="[https://kubernetes.io/](https://kubernetes.io/)">\<img src="[https://skillicons.dev/icons?i=kubernetes](https://skillicons.dev/icons?i=kubernetes)" width="48"/>\</a> \<a href="[https://git-scm.com/](https://git-scm.com/)">\<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="48"/>\</a> \<a href="[https://github.com/](https://github.com/)">\<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="48"/>\</a> \</p>
 
-## 🚀 Languages and Tools:
+### 🖥️ Operating Systems & Virtualization
 
-<p align="left"> 
-    <a href="https://www.java.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/> </a>
-    <a href="https://reactjs.org/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/react-native.png"/> </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.icons8.com/color/48/000000/javascript.png"/> </a> 
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/html-5.png"/> </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/css3.png"/> </a> 
-    <a href="https://getbootstrap.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/> </a> 
-    <a href="https://www.python.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/python.png"/> </a> 
-    <a style="padding-right:8px;" href="https://nodejs.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/nodejs.png"/> </a> 
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"/> </a>
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/git.png"/> </a> 
-  
-   
-   
-</p>
+\<p align="left"> \<a href="[https://www.microsoft.com/windows-server](https://www.microsoft.com/windows-server)">\<img src="[https://skillicons.dev/icons?i=windows](https://skillicons.dev/icons?i=windows)" width="48"/>\</a> \<a href="[https://www.linux.org/](https://www.linux.org/)">\<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" width="48"/>\</a> \<a href="[https://www.vmware.com/](https://www.vmware.com/)">\<img src="[https://skillicons.dev/icons?i=vmware](https://skillicons.dev/icons?i=vmware)" width="48"/>\</a> \</p>
 
-<!-- [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)  [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) [![GraphQL Badge](https://img.shields.io/badge/-GraphQl-e535ab?style=for-the-badge&labelColor=black&logo=node.js&logoColor=e535ab)](#) -->
-<br/>
+### 💻 Scripting & Programming
 
-<p align="center">
-    <a href="https://github.com/Mainakroy050/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mainak Roy's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Mainakroy050&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
-</p>
+\<p align="left"> \<a href="[https://learn.microsoft.com/en-us/powershell/](https://learn.microsoft.com/en-us/powershell/)">\<img src="[https://skillicons.dev/icons?i=powershell](https://skillicons.dev/icons?i=powershell)" width="48"/>\</a> \<a href="[https://www.python.org/](https://www.python.org/)">\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="48"/>\</a> \<a href="[https://www.gnu.org/software/bash/](https://www.gnu.org/software/bash/)">\<img src="[https://skillicons.dev/icons?i=bash](https://skillicons.dev/icons?i=bash)" width="48"/>\</a> \</p>
 
-## 📊 My Github Stats
+### 📊 Monitoring & IT Operations
 
-  <br/>
-    <a href="https://github.com/Mainakroy050/github-readme-stats"><img alt="Mainak Roy's Github Stats" src="https://github-readme-stats.vercel.app/api?username=Mainakroy050&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <a href="https://github.com/Mainakroy050/github-readme-stats"><img alt="Mainak Roy's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mainakroy050&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-<br/>
-<br/>
+- ScienceLogic SL1
+- ServiceNow
+- VMware vCenter & ESXi
+- Microsoft Active Directory & Group Policy
+- MECM / SCCM and WSUS
+- CloudWatch and Azure Monitor
 
-<a href="https://github.com/Mainakroy050/github-readme-activity-graph"><img alt="Mainak Roy's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=Mainakroy050&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a>
+## 🏅 Certifications
 
-<br/>
-<br/>
+- AWS Certified Cloud Practitioner (CLF-C02)
+- Microsoft Azure Fundamentals (AZ-900)
 
-## Connect with me:
-<p align="left">
+## 📊 GitHub Statistics
 
-<a href = "https://www.linkedin.com/in/mainak-roy-2b62b11a3/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-<a href = "https://twitter.com/i_m_mainakroy_"><img src="https://img.icons8.com/fluent/48/000000/twitter.png"/></a>
-<a href = "https://www.instagram.com/mainakroy050/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
+\<p align="center"> \<a href="[https://github.com/Mainakroy050](https://github.com/Mainakroy050)"> \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=Mainakroy050&show_icons=true&theme=react&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=Mainakroy050\&show_icons=true\&theme=react\&hide_border=true\&bg_color=0D1117)"/> \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mainakroy050&layout=compact&theme=react&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=Mainakroy050\&layout=compact\&theme=react\&hide_border=true\&bg_color=0D1117)"/> \</a> \</p>
 
+\<p align="center"> \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Mainakroy050&theme=black-ice&hide_border=true&background=060A0CD0](https://github-readme-streak-stats.herokuapp.com/?user=Mainakroy050\&theme=black-ice\&hide_border=true\&background=060A0CD0)"/> \</p>
 
-</p>
+## 🤝 Connect With Me
 
-## ❤ Views and Followers
-<a href="https://github.com/Mainakroy050/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=Mainakroy050">
-</a>
-<a href="https://github.com/Mainakroy050?tab=followers"><img src="https://img.shields.io/github/followers/Mainakroy050?label=Followers&style=social" alt="GitHub Badge"></a>
+\<p align="left">
+\<a href="[https://www.linkedin.com/in/mainak-roy-2b62b11a3/](https://www.linkedin.com/in/mainak-roy-2b62b11a3/)">\<img src="[https://img.icons8.com/fluent/48/000000/linkedin.png](https://img.icons8.com/fluent/48/000000/linkedin.png)"/>\</a>
+\<a href="[https://github.com/Mainakroy050](https://github.com/Mainakroy050)">\<img src="[https://img.icons8.com/fluent/48/000000/github.png](https://img.icons8.com/fluent/48/000000/github.png)"/>\</a>
+\<a href="mailto\:mainakroy050\@gmail.com">\<img src="[https://img.icons8.com/fluent/48/000000/gmail.png](https://img.icons8.com/fluent/48/000000/gmail.png)"/>\</a>
+\</p>
+
+## 👀 Profile Views
+
+\<img src="[https://komarev.com/ghpvc/?username=Mainakroy050&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Mainakroy050\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
+followers/Mainakroy050?label=Followers&style=social" alt="GitHub Badge"></a>
